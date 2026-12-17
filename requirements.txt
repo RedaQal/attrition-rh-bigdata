@@ -1,0 +1,8 @@
+pyspark==3.5.0
+numpy
+pandas
+pyarrow
+plotly
+streamlit
+jupyterlab
+ipykernel

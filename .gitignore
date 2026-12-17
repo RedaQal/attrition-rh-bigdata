@@ -1,0 +1,17 @@
+# donnees brutes et artefacts
+data/*
+!data/.gitkeep
+metastore_db/
+derby.log
+spark-warehouse/
+*.log
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv*/
+.venv/
+# secrets et configuration locale Hive
+hive-site.local.xml
+.env
+.streamlit/secrets.toml
